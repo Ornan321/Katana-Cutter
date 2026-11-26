@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Katana Cutter</string>
+    <string name="app_subtitle">Image, CBZ &amp; PDF Cutter Pro</string>
+    <string name="app_version_label">Katana Cutter v2.8.0 Pro</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Atelier</string>
+    <string name="nav_projects">Projets</string>
+    <string name="nav_monitor">Moniteur</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Actions -->
+    <string name="action_add_files">Ajouter fichiers</string>
+    <string name="action_add_files_sub">CBZ, PDF ou images</string>
+    <string name="action_extract_folder">Extraire dossier</string>
+    <string name="action_extract_folder_sub">Dossier de CBZ / PDF</string>
+    <string name="action_cut">Découper</string>
+    <string name="action_cut_sub">Lancer selon paramètres</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save_project">Sauver projet</string>
+    <string name="action_load_project">Charger</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_close">Fermer</string>
+
+    <!-- Status -->
+    <string name="status_ready">PRÊT</string>
+    <string name="status_extracting">EXTRACTION</string>
+    <string name="status_stitching">ASSEMBLAGE</string>
+    <string name="status_cutting">DÉCOUPE</string>
+    <string name="status_done">TERMINÉ</string>
+    <string name="status_cancelled">ANNULÉ</string>
+    <string name="status_error">ERREUR</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_katana_icon">Icône officielle Katana Cutter</string>
+    <string name="cd_katana_logo">Logo Katana Cutter</string>
+    <string name="cd_notifications">Ouvrir les notifications</string>
+    <string name="cd_help">Ouvrir le guide et l\'aide</string>
+    <string name="cd_settings">Ouvrir les paramètres</string>
+    <string name="cd_theme_toggle">Changer le thème clair ou sombre</string>
+    <string name="cd_prev_item">Élément précédent</string>
+    <string name="cd_next_item">Élément suivant</string>
+    <string name="cd_zoom_in">Zoom avant</string>
+    <string name="cd_zoom_out">Zoom arrière</string>
+    <string name="cd_fullscreen">Plein écran</string>
+    <string name="cd_preview_image">Aperçu de l\'image active</string>
+    <string name="cd_detail_character">Aperçu détaillé</string>
+</resources>

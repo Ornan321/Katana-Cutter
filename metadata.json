@@ -1,0 +1,8 @@
+{
+  "name": "Katana Cutter",
+  "description": "Application Android native pour l\u0027extraction, l\u0027assemblage et le découpage intelligent de mangas, webtoons, CBZ et PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
